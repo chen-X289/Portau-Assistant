@@ -1,0 +1,46 @@
+* {font-family:"Microsoft YaHei UI";font-size:14px;color:#e6eff7;}
+QWidget#root,QDialog,QMessageBox {background:#0c1420}
+QFrame#panel {background:#142130;border:1px solid #28384a;border-radius:13px}
+QFrame#hero {background:qlineargradient(x1:0,y1:0,x2:1,y2:0,stop:0 #103e40,stop:1 #142833);border:1px solid #285859;border-radius:13px}
+QLabel {background:transparent;border:0}
+QLabel#brand {font-size:21px;font-weight:700;}
+QLabel#big {font-size:24px;font-weight:700;color:#eafff8}
+QLabel#gain {font-size:32px;font-weight:700;color:#72f3cf}
+QLabel#section {font-size:16px;font-weight:700}
+QLabel#mint {color:#67e4c2;font-weight:700}
+QLabel#note {color:#a1b5c9;font-size:13px}
+QPushButton,QComboBox,QSpinBox,QLineEdit {background:#1c2e40;border:1px solid #33495d;border-radius:7px;padding:6px 10px}
+QPushButton:hover,QComboBox:hover,QSpinBox:hover {border:1px solid #5bd5b7;background:#263d50}
+QPushButton:pressed {background:#124840}
+QPushButton:disabled {color:#687d90;border-color:#293845;background:#172534}
+QPushButton#primary {background:#69e2c1;color:#0e2b2c;border:1px solid #78e5cc;font-weight:700}
+QPushButton#primary:hover {background:#94f1d7}
+QPushButton[card="true"] {font-family:"Segoe UI","Microsoft YaHei UI";font-size:17px;font-weight:600;padding:2px;border-radius:8px}
+QPushButton[face="normal"] {background:#d6e4ee;color:#19344c;border:1px solid #eff8ff}
+QPushButton[face="empty"] {background:#101c2a;color:#92aac0;border:1px dashed #465e72}
+QPushButton[face="joker"] {background:#483855;color:#edc8ff;border:1px solid #8865a3}
+QPushButton[face="unknown"] {background:#5f3825;color:#ffcf94;border:1px solid #efad6c}
+QPushButton[card="true"]:hover {border:2px solid #66eddf}
+QPushButton[highlight="true"] {background:#15564f;color:#92ffe0;border:2px solid #65e6c3}
+QComboBox QAbstractItemView,QMenu {background:#1a2b3b;selection-background-color:#1b6257;padding:4px}
+QMenu::item {padding:6px 18px}
+QMenu::item:selected {background:#205b53}
+QTableWidget {background:transparent;border:0;gridline-color:#293949;outline:0;selection-background-color:#184740;selection-color:#8cf7d3}
+QHeaderView::section {background:#1d3042;border:0;color:#abc1d5;padding:6px;text-align:left;font-size:13px}
+QScrollBar:vertical {background:#101d2c;width:10px}
+QScrollBar::handle:vertical {background:#3a5569;border-radius:4px;min-height:24px}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0}
+QToolTip {background:#22374a;border:1px solid #47647a;color:white;padding:4px}
+
+QLabel#welcomeTitle {font-size:30px;font-weight:700;color:#effffb}
+QLabel#intro {font-size:16px;color:#d0e7ea}
+QLabel#arrow {color:#68dfbe;font-size:22px;font-weight:600}
+QFrame#illustration {background:#102733;border:1px solid #30535e;border-radius:12px}
+QPushButton#option {background:#142130;border:1px solid #2b4156;border-radius:12px;padding:0}
+QPushButton#option:hover,QPushButton#option:focus {background:#1a3342;border-color:#5bd5b7}
+QPushButton#start {background:#69e2c1;color:#0c3030;font-size:16px;font-weight:700;padding:11px 19px;border:1px solid #72e9cc;border-radius:8px}
+QPushButton#start:hover,QPushButton#start:focus {background:#9af5dd}
+QListWidget {background:#142130;border:1px solid #2f4557;border-radius:7px;outline:none}
+QListWidget::item {padding:8px}
+QListWidget::item:selected {color:#9ff6e0;background:#194942}
+QListWidget::item:hover:!selected {background:#1d3448}

@@ -1,0 +1,509 @@
+[
+  {
+    "id": "A01",
+    "file": "evidence/A01.png",
+    "sha256": "5b68afdd1eb033bff2f1c630841ac082d4e13e550b73907dc4b1d8ef945b3b7b",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 0,
+    "opp_score": 0,
+    "board": [
+      "A",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "my_hand": [
+      "2",
+      "K",
+      "10",
+      "X"
+    ],
+    "opp_hand": [
+      "A",
+      "X",
+      "Q",
+      "9"
+    ]
+  },
+  {
+    "id": "A02",
+    "file": "evidence/A02.png",
+    "sha256": "d05a73d7b70b3fa0ddc5bb33c02ebd6cabaf3bd3221c612a040ceb5f5f27e88f",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 2,
+    "opp_score": 2,
+    "board": [
+      "A",
+      "2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Q",
+      null
+    ],
+    "my_hand": [
+      "K",
+      "10",
+      "X",
+      "10"
+    ],
+    "opp_hand": [
+      "A",
+      "X",
+      "9",
+      "7"
+    ]
+  },
+  {
+    "id": "A03",
+    "file": "evidence/A03.png",
+    "sha256": "a1757cb30fb9a533ebf9133b0665149024f07b625db59f0aa1b4dc42ea92b4c5",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 9,
+    "opp_score": 6,
+    "board": [
+      "A",
+      "2",
+      null,
+      null,
+      null,
+      null,
+      "X",
+      null,
+      "9",
+      null,
+      null,
+      "Q",
+      null
+    ],
+    "my_hand": [
+      "K",
+      "10",
+      "10",
+      "5"
+    ],
+    "opp_hand": [
+      "A",
+      "X",
+      "7",
+      "5"
+    ]
+  },
+  {
+    "id": "A04",
+    "file": "evidence/A04.png",
+    "sha256": "b6609c46e11a949f85080d36113f8bd10d71c28a43e28a897f61fb8d13a98e85",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 12,
+    "opp_score": 13,
+    "board": [
+      "A",
+      "2",
+      null,
+      null,
+      "5",
+      null,
+      "X",
+      "X",
+      "9",
+      null,
+      null,
+      "Q",
+      null
+    ],
+    "my_hand": [
+      "K",
+      "10",
+      "K",
+      "3"
+    ],
+    "opp_hand": [
+      "A",
+      "7",
+      "5",
+      "Q"
+    ]
+  },
+  {
+    "id": "A05",
+    "file": "evidence/A05.png",
+    "sha256": "c8a6cdee90bdba3392d627da87f1d11b993b08092a248a4c7a36a2ab39db92d9",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 15,
+    "opp_score": 12,
+    "board": [
+      "A",
+      "2",
+      "3",
+      null,
+      "5",
+      null,
+      "7",
+      "X",
+      "9",
+      null,
+      null,
+      "Q",
+      null
+    ],
+    "my_hand": [
+      "10",
+      "K",
+      "J",
+      "J"
+    ],
+    "opp_hand": [
+      "5",
+      "Q",
+      "J",
+      "X"
+    ]
+  },
+  {
+    "id": "A06",
+    "file": "evidence/A06.png",
+    "sha256": "cdf03d031b5efb8f26bc7b869b94f95bab261292965e1a514abcb234ef9adae3",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 19,
+    "opp_score": 19,
+    "board": [
+      "A",
+      "2",
+      "3",
+      null,
+      "5",
+      "X",
+      "7",
+      "X",
+      "9",
+      null,
+      "J",
+      "Q",
+      null
+    ],
+    "my_hand": [
+      "10",
+      "K",
+      "J",
+      "3"
+    ],
+    "opp_hand": [
+      "5",
+      "Q",
+      "J",
+      "7"
+    ]
+  },
+  {
+    "id": "A07",
+    "file": "evidence/A07.png",
+    "sha256": "49951a34c952f493061735f4a926ec192797fb41b6ce2af47e9ee1ab25aeee62",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 26,
+    "opp_score": 25,
+    "board": [
+      "A",
+      "2",
+      "3",
+      "4",
+      "5",
+      "X",
+      "7",
+      "X",
+      "9",
+      "10",
+      "J",
+      "Q",
+      null
+    ],
+    "my_hand": [
+      "K",
+      "J",
+      "3",
+      "A"
+    ],
+    "opp_hand": [
+      "5",
+      "Q",
+      "7",
+      "K"
+    ]
+  },
+  {
+    "id": "B01",
+    "file": "evidence/B01.png",
+    "sha256": "621fe9937ae6b32b5e16321fb849fa274047f350ed7c24c6f2d37ea2faa70f9f",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 0,
+    "opp_score": 2,
+    "board": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "8",
+      null,
+      "10",
+      null,
+      null,
+      null
+    ],
+    "my_hand": [
+      "2",
+      "X",
+      "K",
+      "7"
+    ],
+    "opp_hand": [
+      "10",
+      "J",
+      "7",
+      "X"
+    ]
+  },
+  {
+    "id": "B02",
+    "file": "evidence/B02.png",
+    "sha256": "555cb4d99c8021addd8d940400974ec7dda2b1073c87d4420ecf3dd51d909b67",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 7,
+    "opp_score": 4,
+    "board": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "8",
+      "X",
+      "10",
+      "J",
+      null,
+      null
+    ],
+    "my_hand": [
+      "2",
+      "K",
+      "7",
+      "X"
+    ],
+    "opp_hand": [
+      "10",
+      "7",
+      "X",
+      "9"
+    ]
+  },
+  {
+    "id": "B03",
+    "file": "evidence/B03.png",
+    "sha256": "eb68f37a84d5fb0cab0cf2a7775ffd3a50ab675182c0c6cd6e4113ae54a7937b",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 9,
+    "opp_score": 4,
+    "board": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "7",
+      "8",
+      "9",
+      "10",
+      "J",
+      null,
+      null
+    ],
+    "my_hand": [
+      "2",
+      "K",
+      "X",
+      "J"
+    ],
+    "opp_hand": [
+      "10",
+      "7",
+      "X",
+      "X"
+    ]
+  },
+  {
+    "id": "B04",
+    "file": "evidence/B04.png",
+    "sha256": "ee091985224e1a2ef446b85b85af3104cb2055af2ea009f96e469c2d30677b92",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 11,
+    "opp_score": 7,
+    "board": [
+      null,
+      "2",
+      null,
+      null,
+      null,
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "J",
+      null,
+      null
+    ],
+    "my_hand": [
+      "K",
+      "X",
+      "J",
+      "10"
+    ],
+    "opp_hand": [
+      "7",
+      "X",
+      "X",
+      "K"
+    ]
+  },
+  {
+    "id": "B05",
+    "file": "evidence/B05.png",
+    "sha256": "633b272aff74cc2246e2af4d4bbc99853bde447058e2dfcc77f8537cd96bf695",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 17,
+    "opp_score": 14,
+    "board": [
+      null,
+      "2",
+      null,
+      "X",
+      "X",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "J",
+      null,
+      null
+    ],
+    "my_hand": [
+      "K",
+      "10",
+      "9",
+      "7"
+    ],
+    "opp_hand": [
+      "7",
+      "X",
+      "K",
+      "5"
+    ]
+  },
+  {
+    "id": "B06",
+    "file": "evidence/B06.png",
+    "sha256": "ba93d3e60467871cde6db119ea8dcb20f69028203ced87e3ea8f9072e29587be",
+    "size": [
+      2560,
+      1440
+    ],
+    "turn": "me",
+    "my_score": 16,
+    "opp_score": 21,
+    "board": [
+      null,
+      "2",
+      "X",
+      "X",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "J",
+      null,
+      null
+    ],
+    "my_hand": [
+      "K",
+      "10",
+      "9",
+      "X"
+    ],
+    "opp_hand": [
+      "7",
+      "K",
+      "5",
+      "8"
+    ]
+  }
+]

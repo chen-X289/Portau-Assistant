@@ -1,0 +1,16 @@
+[
+  {
+    "id": "C01",
+    "file": "evidence/C01.png",
+    "sha256": "e4ab00f2fa7c314dddd70d2544acb13a6c50cae08a0fcb840a54b4305f10f390",
+    "size": [2560, 1440],
+    "turn": "me",
+    "my_score": 11,
+    "opp_score": 15,
+    "board": [null, null, "3", null, null, "6", "7", "8", "9", "10", "X", null, "K"],
+    "my_hand": ["A", "6", "2", "9"],
+    "opp_hand": ["X", "K", "6", "10"],
+    "fresh": [3],
+    "used_min": [1, 0]
+  }
+]

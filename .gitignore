@@ -1,0 +1,16 @@
+evidence/
+.venv/
+__pycache__/
+.pytest_cache/
+work/
+build/
+dist/
+*.spec
+*.zip
+*.log
+
+smoke-result.txt
+HANDOFF.md
+independent.txt
+.env
+.env.*
